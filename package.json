@@ -1,0 +1,1 @@
+{"dependencies":{"axios":"^1.7.9","express":"^4.21.2","form-data":"^4.0.6"},"description":"WhatsApp bot (Cloud API): terima video, enhance jadi HD, hantar balik. User post sendiri ke Status.","main":"server.js","name":"whatsapp-hd-bot","scripts":{"start":"node server.js","test-enhance":"node test-enhance.js"},"version":"1.0.0"}
